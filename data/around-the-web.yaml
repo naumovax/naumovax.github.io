@@ -11,6 +11,33 @@ x:
         url: "https://x.com/naumovax/status/1975520883256012910"
 
 items:
+  - date: "2026-12-02"
+    date_label: "December 2026"
+    type: "Article"
+    source: "PT ESC Blog"
+    title: "The Power of Correlation: Hunting Unknown Threats with Generic Suricata Rules"
+    description: "A research article based on my SuriCon 2026 talk, exploring how correlations between generic Suricata rules can uncover previously undetected threats."
+    url: "https://ptesc.tech/en/correlation-power-suricata-generic/"
+    image: "/images/around-the-web/suricata-1-2026.jpg"
+
+  - date: "2026-08-20"
+    date_label: "20–21 August 2026"
+    type: "Event"
+    source: "OFFZONE · Moscow, Russia 🇷🇺"
+    title: "OFFZONE 2026"
+    description: "Attended OFFZONE 2026, an international conference focused on practical cybersecurity, technical research, emerging threats, and knowledge exchange within the security community."
+    url: "https://offzone.moscow/"
+    image: "/images/around-the-web/offzone-1-2026.jpg"
+
+  - date: "2024-08-22"
+    date_label: "22–23 August 2024"
+    type: "Event"
+    source: "OFFZONE · Moscow, Russia 🇷🇺"
+    title: "OFFZONE 2024"
+    description: "Attended OFFZONE 2024, a technical cybersecurity conference covering vulnerability research, attack techniques, threat detection, and practical security challenges."
+    url: "https://2024.offzone.moscow/"
+    image: "/images/around-the-web/offzone-1-2024.jpg"
+
   - date: "2026-02-05"
     date_label: "February 2026"
     type: "Article"

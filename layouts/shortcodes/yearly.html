@@ -33,17 +33,23 @@
                   <p class="event-title">{{ .title }}</p>
                 {{- end }}
                 {{- with .description }}<p>{{ . }}</p>{{ end }}
-                <div class="event-links">
+                <div class="event-links"{{ if eq $kind "talks" }} style="display:flex;flex-wrap:wrap;gap:8px 16px"{{ end }}>
                   {{- if eq $kind "talks" }}
+                    {{- with .event_url }}
+                      {{- if in (slice "coming soon" "will be soon") (lower .) }}<span>🌐 Event page coming soon</span>
+                      {{- else }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">🌐 Event page</a>{{ end }}
+                    {{- end }}
                     {{- with .slides }}
-                      {{- if eq . "will be soon" }}<span>Slides: Coming soon</span>
-                      {{- else }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Slides ↗</a>{{ end }}
+                      {{- if in (slice "coming soon" "will be soon") (lower .) }}<span>📑 Slides coming soon</span>
+                      {{- else if hasPrefix . "/presentations/" }}
+                        {{- if fileExists (printf "static%s" .) }}<a href="{{ "pdf-viewer/" | relURL }}?file={{ . | urlquery }}">📑 Slides</a>
+                        {{- else }}<span>📑 Slides coming soon</span>{{ end }}
+                      {{- else }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">📑 Slides</a>{{ end }}
                     {{- end }}
                     {{- with .video }}
-                      {{- if eq . "will be soon" }}<span>Video: Coming soon</span>
-                      {{- else }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Video ↗</a>{{ end }}
+                      {{- if in (slice "coming soon" "will be soon") (lower .) }}<span>🎥 Video coming soon</span>
+                      {{- else }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">🎥 Video</a>{{ end }}
                     {{- end }}
-                    {{- with .event_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Event page ↗</a>{{ end }}
                   {{- else }}
                     {{- with .url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Read ↗</a>
                     {{- else }}<span class="soon">Link coming soon</span>{{ end }}

@@ -28,7 +28,8 @@
   sort_date: "2026-09-30"
   status: done
   title: "What If We Stop Looking at Email? Hunting Phishing Kits Beyond the Inbox"
-  video: "will be soon"
+  slides: "/presentations/2026/KseniiaNaumova_KazHackStan2026.pdf"
+  video: "https://youtu.be/ss3Oknf8PA8?si=2rbJME5jJqfBga6a"
   event_url: "https://kazhackstan.com/"
   images: ["/images/talks/kazhackstan-1-2026.jpg"]
 
@@ -40,8 +41,8 @@
   sort_date: "2026-11-19"
   status: done
   title: "The Power of Correlation: Hunting Unknown Threats with Generic Suricata Rules"
-  slides: "will be soon"
-  video: "will be soon"
+  slides: "/presentations/2026/KseniiaNaumova_Suricon2026.pdf"
+  video: "coming soon"
   event_url: "https://suricon.net/"
   images: ["/images/talks/suricon-1-2026.jpg"]
 
