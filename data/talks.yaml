@@ -42,7 +42,7 @@
   status: done
   title: "The Power of Correlation: Hunting Unknown Threats with Generic Suricata Rules"
   slides: "/presentations/2026/KseniiaNaumova_Suricon2026.pdf"
-  video: "coming soon"
+  video: "https://youtu.be/desD4XaJO-8?si=ErVCsRac4LVod9hB"
   event_url: "https://suricon.net/"
   images: ["/images/talks/suricon-1-2026.jpg"]
 
